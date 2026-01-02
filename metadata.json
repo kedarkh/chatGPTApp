@@ -1,0 +1,5 @@
+{
+  "name": "Gemini-Powered App Chat",
+  "description": "A ChatGPT-like interface with an integrated app marketplace to connect third-party services like banking and retail directly into your chat workflow.",
+  "requestFramePermissions": []
+}
